@@ -1,0 +1,17 @@
+{
+  "unity_project_root": "D:/Unity Projects/Mayland",
+  "unity_export_subpath": "Assets/GeneratedWorld",
+  "blender_executable": "C:/Program Files/Blender Foundation/Blender 4.1/blender.exe",
+  "chunk_size": 250.0,
+  "chunk_parent_collections": ["Towns", "Unsorted_Props"],
+  "locked_collections": [],
+  "collection_prefixes": {
+    "Hero_Roads": "Road_",
+    "Hero_Terrain": "Terrain_",
+    "Hero_Bridges": "Bridge_",
+    "Hero_Tunnels": "Tunnel_",
+    "Hero_Water": "Sea_",
+    "Hero_Buildings": "Building_",
+    "Hero_Foliage": "Crown_"
+  }
+}

@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Blender auto-backups
+*.blend1
+*.blend2
+
+# Logs & generated manifests
+*.log
+scene_manifest.json
+
+# Stray legacy Unity folder
+Unity project/
